@@ -30,5 +30,5 @@ try{
 try{
     fs.unlinkSync("dididid.txt");
 } catch(err){
-    console.log("Error in deleting the file", err);
+    console.log("Error in deleting the file you requested", err);
 }
